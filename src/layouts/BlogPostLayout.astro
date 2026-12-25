@@ -54,6 +54,7 @@ const ogImg = image ? image.src : `https://cobra.monster/blog/og/${id}.png`;
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="generator" content={Astro.generator} />
   <meta property="og:title" content={title} />
+  <meta property="og:description" content={subtitle} />
   <!-- <meta property="og:description" content={`${subtitle}${minutesRead ? ' -' + minutesRead : ''}`} /> -->
   <meta property="og:image" content={ogImg} />
   <title>{title}</title>
